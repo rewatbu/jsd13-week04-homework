@@ -1,0 +1,18 @@
+.container {
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    border: 2px solid black;
+    padding: 20px;
+}
+
+#fig1 {
+    display: inline-block;
+    background: rgb(60, 142, 35);
+    font-size: 4.5rem;
+    border: 10px;
+    padding: 10px;
+    border-radius: 20px;
+    font-weight: bold;
+    font-family: sans-serif;
+}
