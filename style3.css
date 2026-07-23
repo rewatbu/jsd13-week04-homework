@@ -1,0 +1,63 @@
+.container {
+    display: flex;
+    flex-direction: column;
+    font-family: sans-serif;
+    max-width: 1200px;
+    height: auto;
+}
+
+.card-container {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    gap: 10px;
+}
+
+.dura-container {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    gap: 7px;
+}
+
+.card1, .card2, .card3 {
+    flex-wrap: wrap;
+}
+
+.fig {
+    font-size: xx-large;
+    font-weight: 800;
+}
+
+.fig1 {
+    display: inline;
+    background-color: blue;
+    color: white;
+    padding: 5px 10px;
+    border-radius: 10px;
+}
+
+.fig2 {
+    display: inline;
+    background-color: green;
+    color: black;
+    padding: 5px 10px;
+    border-radius: 10px;
+}
+
+.fig3 {
+    display: inline;
+    background-color: yellow;
+    color: black;
+    padding: 5px 10px;
+    border-radius: 10px;
+}
+
+.description {
+    font-weight: bold;
+}
+
+.dura-item p:last-child {
+    font-size: smaller;
+    font-weight: bold;
+}
