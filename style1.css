@@ -1,0 +1,21 @@
+.container {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    border: 2px solid black;
+    font-family: sans-serif;
+}
+
+.content {
+  flex: 1; /* Take remaining space */
+}
+
+.content p:first-child {
+    font-size: xx-large;
+    font-weight: bold;
+}
+
+.content img {
+    max-width: 100%;
+    height: auto;
+}
